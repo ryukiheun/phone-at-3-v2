@@ -1,3 +1,9 @@
+"""Write the one-line comedy entry to entry.txt.
+
+The line is spoken by a phone at 3% battery. OUTPUT_DIR selects the
+output directory (default: /output).
+"""
+
 import os
 
 LINE = "I'm at 3%, so quickly: I loved my charger, I hated your alarms, and those 2 a.m. texts to your ex? You meant every word."
